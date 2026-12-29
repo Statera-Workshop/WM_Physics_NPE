@@ -1,0 +1,17 @@
+{
+ "name": "wmb_npe",
+ "group": "WM_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, better than the reference",
+ "metric": "20-step roll-out position RMSE (box 1 x 1)",
+ "value": 0.1176,
+ "chance": 0.2547,
+ "first10_loss": 0.85694,
+ "last10_loss": 0.28139,
+ "gpu_h": 0.001,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-29 12:58",
+ "notes": "Neural Physics Engine (Chang et al. 2017): pairwise encoder applied only to neighbours within 4 radii, summed, decoder with the focus object's state -> next velocity; one-step training; 300 train / 50 test trajectories, 6 balls; 5000 max steps; seed 777"
+}
